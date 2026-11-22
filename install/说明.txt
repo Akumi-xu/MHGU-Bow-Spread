@@ -1,0 +1,19 @@
+MHGU 弓散射角度 v1.0.0-Recomp
+
+将弓的散射箭型水平扇面按比例收窄或放宽。
+
+安装
+在 Windows-MHGURecomp/mods 下新建 MHGU_BOW_SPREAD 文件夹，将包内的 romfs 目录解压到其中。
+在 Recomp 的 Mods 页面启用本 MOD，然后重启游戏。
+
+调节
+打开该 MOD 目录里的 romfs/nativeNX/plugins/bow_spread.ini，修改 spread_percent 并重启游戏。
+参数接受 0 到 200 的整数。0 将水平偏角归零，50 为默认半宽，100 为原版宽度，200 为双倍宽度。
+各散射等级以自己的原版角度为基准。设为 0 时，实际飞行仍可能轻微分离。无效值按 100 处理。
+
+适用范围
+Windows Recomp 0.18.1，Forge 2.0.0，游戏数据 GU 1.4.0。按离线单人使用。
+其它平台、版本及联机尚待验证。调整散射宽度会影响每一箭实际命中的位置。
+
+卸载
+在 Recomp 中禁用或移除本 MOD，重启后恢复原版。
